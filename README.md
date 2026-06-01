@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Harsha Pande 👋
 
-<!--
-**Harsha2101/Harsha2101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student
 
-Here are some ideas to get you started:
+💻 Aspiring MERN Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Passionate about building modern web applications and continuously learning new technologies.
+
+## About Me
+
+I am an MCA student with a strong interest in web development and software engineering. I enjoy creating user-friendly, responsive, and impactful digital solutions while continuously improving my technical skills.
+
+## Tech Stack
+
+* React.js
+* JavaScript
+* Node.js
+* Express.js
+* MongoDB
+* HTML5
+* CSS3
+* Git & GitHub
+
+## Portfolio
+
+https://harsha-portfolio-flax.vercel.app/
+
+## Current Focus
+
+* Full Stack Development
+* Frontend Development
+* MERN Stack
+* Software Engineering
+* Building Real-World Applications
+
+## Connect With Me
+
+📧 Email: [pandeyharsha321@gmail.com](mailto:pandeyharsha321@gmail.com)
+
+🌐 Portfolio: https://harsha-portfolio-flax.vercel.app/
+
+💻 GitHub: https://github.com/Harsha2101
+
